@@ -25,7 +25,8 @@ Upowszechnienie life long learning. Włączenie life long learning do powszechne
 # Challenges & Solutions (Dreamer|Realist|Critic)
 
 In the following folders, you have access to the raw data from the workshops. 
-1. **Warsaw, 18-19.01.2020 (Polish)**
+1. **Warsaw, 18-19.01.2020**
+ [Challenges & Solutions (Polish)](https://docs.google.com/spreadsheets/d/1OpL9cNWNnNPcn6Gczvi_x7TaoOA1-T5iggbvTLEp4T4/edit?usp=sharing)
 
 # How to build your own workshop
 
