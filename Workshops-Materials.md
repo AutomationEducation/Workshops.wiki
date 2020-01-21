@@ -30,9 +30,7 @@ In the following folders, you have access to the raw data from the workshops.
 
 # How to build your own workshop
 
-together with Automation & Education
+The material is available to use both for in cooperation with Automation & Education, as well as for your own purposes (no commercial, and commercial). 
 
-For your own purposes
-
-
+Materials are coming soon.
 
